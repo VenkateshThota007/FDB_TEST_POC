@@ -1,0 +1,11 @@
+# capacity_id = "1b839980-0025-4e15-9231-467758165c40"
+capacity_id               = "28baadbb-5863-4a8c-9cd6-0965d49bf681"
+tenant_id                 = "7f7268a4-7179-4a42-9837-40255b1c21e5"
+workspace_name            = "FDB-Terraform-Workspace-Venky"
+sample_sql_database_name  = "FDB_TF_Sample_SQL_DB"
+enable_github_integration = false
+github_owner              = "VenkateshThota007"
+github_repo               = "FDB_TEST_POC"
+github_branch             = "main"
+github_directory          = "/fabric"
+github_connection_id      = ""

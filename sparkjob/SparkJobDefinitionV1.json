@@ -1,0 +1,11 @@
+{
+  "executableFile": null,
+  "defaultLakehouseArtifactId": "d1100b58-0da3-4385-8a74-981121ff11db",
+  "mainClass": "",
+  "additionalLakehouseIds": [],
+  "retryPolicy": null,
+  "commandLineArguments": "",
+  "additionalLibraryUris": [],
+  "language": "Python",
+  "environmentArtifactId": null
+}
